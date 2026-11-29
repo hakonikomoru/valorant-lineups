@@ -16791,6 +16791,202 @@
     ]
   },
   {
+    "id": "y39r28oiibY",
+    "title": "AURR trexx選手が使用！ロータスA守りで使える簡単ホウント定点 #valorant #ヴァロラント #vct #fade #フェイド",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "fade"
+    ],
+    "maps": [
+      "lotus"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "defense"
+    ]
+  },
+  {
+    "id": "25n5btCu1KY",
+    "title": "【ヘイブン】【ソーヴァ】Aエントリーで使える最強リコン定点！！#valorant #vct #ヴァロラント #アセント #イモータル #ずんだもん",
+    "channel": "京VALOチャンネル",
+    "lang": "ja",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "haven"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "attack"
+    ]
+  },
+  {
+    "id": "oc9zwsKCu-4",
+    "title": "【ヘイブン】【フェニックス】Aリテイク用モロトフ定点！！#valorant #vct #ヴァロラント #アセント #イモータル #ずんだもん",
+    "channel": "京VALOチャンネル",
+    "lang": "ja",
+    "agents": [
+      "phoenix"
+    ],
+    "maps": [
+      "haven"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "retake",
+      "molly"
+    ]
+  },
+  {
+    "id": "ny36IRjjBTw",
+    "title": "【ヘイブン】【ソーヴァ】Aメイン索敵で使える防衛リコン定点！！#valorant #vct #ヴァロラント #アセント #イモータル #ずんだもん",
+    "channel": "京VALOチャンネル",
+    "lang": "ja",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "haven"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "defense"
+    ]
+  },
+  {
+    "id": "dfZEqxITwhM",
+    "title": "着弾まで12秒!?アビスの超時間差異次元軌道リコン定点 #valorant #ヴァロラント #sova #ソーヴァ",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "abyss"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "phl5m4_mm1E",
+    "title": "【ヘイブン】【フェニックス】Cリテイク用モロトフ定点！！#valorant #vct #ヴァロラント #アセント #イモータル #ずんだもん",
+    "channel": "京VALOチャンネル",
+    "lang": "ja",
+    "agents": [
+      "phoenix"
+    ],
+    "maps": [
+      "haven"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "retake",
+      "molly"
+    ]
+  },
+  {
+    "id": "6UshjSOJfbI",
+    "title": "CGN Wolfen選手が使用！サンセットAエルボー奥に刺さる最強リコン定点 #valorant #ヴァロラント #vct #sova #ソーヴァ",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "sunset"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "PEyZzzCHmO8",
+    "title": "ミッド完全封鎖！サミットのミッドを完全に封鎖できるバリアメッシュ定点 #valorant #ヴァロラント #deadlock #デッドロック",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "deadlock"
+    ],
+    "maps": [
+      "summit"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "6vpMFGbsVnc",
+    "title": "Brim Post-Plant Molly Lineup for C Site on Lotus",
+    "channel": "ItsDANYGEN - Best Lineups & Clips",
+    "lang": "en",
+    "agents": [
+      "brimstone"
+    ],
+    "maps": [
+      "lotus"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "postplant",
+      "molly"
+    ]
+  },
+  {
+    "id": "bvlE_hTXLts",
+    "title": "Gekko Post-Plant Molly Lineup for B Default on Haven",
+    "channel": "ItsDANYGEN - Best Lineups & Clips",
+    "lang": "en",
+    "agents": [
+      "gekko"
+    ],
+    "maps": [
+      "haven"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "postplant",
+      "molly"
+    ]
+  },
+  {
+    "id": "qV3b3x0OY54",
+    "title": "*NEW* Radiant Killjoy Guide On LOTUS! 👑 (SETUPS + LINEUPS)",
+    "channel": "Reco",
+    "lang": "en",
+    "agents": [
+      "killjoy"
+    ],
+    "maps": [
+      "lotus"
+    ],
+    "short": false,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "setup"
+    ]
+  },
+  {
     "id": "gFa12N_hZf4",
     "title": "設置中の敵をULTで確殺！デッドロック最強ULT定点【アセント/デッドロック】",
     "channel": "【VALORANT 定点&小技】",
