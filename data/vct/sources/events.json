@@ -33,7 +33,7 @@
     "region": "pacific",
     "name": "VCT 2027 Pacific Kickoff",
     "short": "Pacific Kickoff",
-    "start": "2027-01-11"
+    "start": "2027-01-10"
   },
   {
     "id": 3161,
@@ -42,7 +42,7 @@
     "region": "international",
     "name": "Masters Seoul 2027",
     "short": "Masters Seoul",
-    "start": "2027-02-20"
+    "start": "2027-02-19"
   },
   {
     "id": 3162,
@@ -60,6 +60,6 @@
     "region": "international",
     "name": "VALORANT Champions 2027",
     "short": "Champions",
-    "start": "2027-09-16"
+    "start": "2027-09-15"
   }
 ]
