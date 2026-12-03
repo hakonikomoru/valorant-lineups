@@ -1,14 +1,5 @@
 [
   {
-    "id": 3182,
-    "slug": "china-kickoff-2027",
-    "year": 2027,
-    "region": "china",
-    "name": "VCT 2027 China Kickoff",
-    "short": "China Kickoff",
-    "start": "2027-01-01"
-  },
-  {
     "id": 3176,
     "slug": "emea-kickoff-2027",
     "year": 2027,
@@ -61,5 +52,14 @@
     "name": "VALORANT Champions 2027",
     "short": "Champions",
     "start": "2027-09-15"
+  },
+  {
+    "id": 3182,
+    "slug": "china-kickoff-2027",
+    "year": 2027,
+    "region": "china",
+    "name": "VCT 2027 China Kickoff",
+    "short": "China Kickoff",
+    "start": "2027-12-31"
   }
 ]
