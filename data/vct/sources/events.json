@@ -1,5 +1,14 @@
 [
   {
+    "id": 3182,
+    "slug": "china-kickoff-2027",
+    "year": 2027,
+    "region": "china",
+    "name": "VCT 2027 China Kickoff",
+    "short": "China Kickoff",
+    "start": "2027-01-01"
+  },
+  {
     "id": 3176,
     "slug": "emea-kickoff-2027",
     "year": 2027,
@@ -24,7 +33,7 @@
     "region": "pacific",
     "name": "VCT 2027 Pacific Kickoff",
     "short": "Pacific Kickoff",
-    "start": "2027-01-10"
+    "start": "2027-01-11"
   },
   {
     "id": 3161,
@@ -33,7 +42,7 @@
     "region": "international",
     "name": "Masters Seoul 2027",
     "short": "Masters Seoul",
-    "start": "2027-02-19"
+    "start": "2027-02-20"
   },
   {
     "id": 3162,
@@ -52,14 +61,5 @@
     "name": "VALORANT Champions 2027",
     "short": "Champions",
     "start": "2027-09-15"
-  },
-  {
-    "id": 3182,
-    "slug": "china-kickoff-2027",
-    "year": 2027,
-    "region": "china",
-    "name": "VCT 2027 China Kickoff",
-    "short": "China Kickoff",
-    "start": "2027-12-31"
   }
 ]
