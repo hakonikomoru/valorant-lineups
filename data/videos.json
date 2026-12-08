@@ -18445,6 +18445,199 @@
     "tags": []
   },
   {
+    "id": "9Ckj7OTbDOk",
+    "title": "KILLJOY's POSTPLANT LINEUP FOR B DEFAULT ON HAVEN",
+    "channel": "ItsDANYGEN - Best Lineups & Clips",
+    "lang": "en",
+    "agents": [
+      "killjoy"
+    ],
+    "maps": [
+      "haven"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "postplant"
+    ]
+  },
+  {
+    "id": "VzVM8KzaBkc",
+    "title": "SRB kyu選手が使用！サンセットAラッシュで使えるサイト全体が映る最強リコン定点 #valorant #ヴァロラント #vct #sova #ソーヴァ",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "sunset"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "LMvMJOE3UOM",
+    "title": "敵リスにTPできる!?アビスで使える裏取り用ゲートクラッシュ定点 #valorant #ヴァロラント #yoru #ヨル",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "yoru"
+    ],
+    "maps": [
+      "abyss"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "6ELF1sxXVMA",
+    "title": "大量キルも狙える!?バインドBショートで使える逃げ先を潰す最強ホットハンド定点 #valorant #ヴァロラント #phoenix #フェニックス",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "phoenix"
+    ],
+    "maps": [
+      "bind"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "molly"
+    ]
+  },
+  {
+    "id": "SWRyvZoIldc",
+    "title": "FNC Cloud選手が使用！アビスAで使える解除阻止ショックボルト定点 #valorant #ヴァロラント #vct #sova #ソーヴァ",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "abyss"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "postplant"
+    ]
+  },
+  {
+    "id": "huBH3NoDxiQ",
+    "title": "DFM Suggest選手が使用！カロードBプッシュで使える逃げ先を潰す最強ホットハンド定点 #valorant #ヴァロラント #vct #phoenix #フェニックス",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "phoenix"
+    ],
+    "maps": [
+      "corrode"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "molly"
+    ]
+  },
+  {
+    "id": "8EmqTd3Qf0E",
+    "title": "Summit A Main Haunt Lineup (Fade) #valorant",
+    "channel": "Valomate | VALORANT Lineups App",
+    "lang": "en",
+    "agents": [
+      "fade"
+    ],
+    "maps": [
+      "summit"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "qd22zqLlYy8",
+    "title": "【伝説⁉】ヘイブンサイファー最強ワンウェイケージセットアップ【VALORANT / ヴァロラント】【Vtuber】",
+    "channel": "T41【オーディンの人】",
+    "lang": "ja",
+    "agents": [
+      "cypher"
+    ],
+    "maps": [
+      "haven"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "oneway",
+      "setup"
+    ]
+  },
+  {
+    "id": "o632VgSaQ_8",
+    "title": "【デス確定⁉】サミットサイファー最強ワイヤーセットアップ【VALORANT / ヴァロラント】【Vtuber】",
+    "channel": "T41【オーディンの人】",
+    "lang": "ja",
+    "agents": [
+      "cypher"
+    ],
+    "maps": [
+      "summit"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "setup"
+    ]
+  },
+  {
+    "id": "L6Bd2TYbJmk",
+    "title": "HIDDEN Vyse Flash Setup on Corrode!!",
+    "channel": "hoverboarD",
+    "lang": "en",
+    "agents": [
+      "vyse"
+    ],
+    "maps": [
+      "corrode"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "setup"
+    ]
+  },
+  {
+    "id": "CHJZtA9oDLA",
+    "title": "Radiant Killjoy INSANE Bind Molly Lineups! 👑",
+    "channel": "Reco",
+    "lang": "en",
+    "agents": [
+      "killjoy"
+    ],
+    "maps": [
+      "bind"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "molly"
+    ]
+  },
+  {
     "id": "gFa12N_hZf4",
     "title": "設置中の敵をULTで確殺！デッドロック最強ULT定点【アセント/デッドロック】",
     "channel": "【VALORANT 定点&小技】",
