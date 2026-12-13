@@ -3292,78 +3292,6 @@
   "addedAt": "2026-09-25"
  },
  {
-  "agent": "viper",
-  "map": "breeze",
-  "youtubeId": "OkN1p94l4Lk",
-  "title": "ブリーズでヴァイパーを使うなら覚えておきたい定点",
-  "channel": "ぐるぐる【定点】",
-  "lang": "ja",
-  "addedAt": "2026-09-25"
- },
- {
-  "agent": "viper",
-  "map": "sunset",
-  "youtubeId": "RUe9Qvpsbq4",
-  "title": "サンセットのかんたん空爆＆スモークセットアップ定点【ヴァイパー】",
-  "channel": "ぐるぐる【定点】",
-  "lang": "ja",
-  "addedAt": "2026-09-25"
- },
- {
-  "agent": "sova",
-  "map": "ascent",
-  "youtubeId": "5_kheJwhQ-A",
-  "title": "【アセント】攻撃でミッドとAサイトの敵にささるダブルショックダーツ定点【ソーヴァ】",
-  "channel": "ぐるぐる【定点】",
-  "lang": "ja",
-  "addedAt": "2026-09-25"
- },
- {
-  "agent": "gekko",
-  "map": "pearl",
-  "youtubeId": "trXsiHoWlMU",
-  "title": "パールで使える便利なモッシュピット定点まとめ【ゲッコー】",
-  "channel": "ぐるぐる【定点】",
-  "lang": "ja",
-  "addedAt": "2026-09-25"
- },
- {
-  "agent": "sova",
-  "map": "icebox",
-  "youtubeId": "RKxGauMgXis",
-  "title": "【アイスボックス】色々な設置妨害とA開幕ダブルショックダーツ定点【ソーヴァ】",
-  "channel": "ぐるぐる【定点】",
-  "lang": "ja",
-  "addedAt": "2026-09-25"
- },
- {
-  "agent": "omen",
-  "map": "lotus",
-  "youtubeId": "oW___xOX_60",
-  "title": "【ロータス】オーメンにしかできない守りで役立つワンウェイスモーク定点/Defense omen one way smoke",
-  "channel": "ぐるぐる【定点】",
-  "lang": "ja",
-  "addedAt": "2026-09-25"
- },
- {
-  "agent": "sova",
-  "map": "pearl",
-  "youtubeId": "3-uSjRQWAlo",
-  "title": "【パール】解除妨害ダブルショックダーツと罠破壊ダーツ定点【ソーヴァ】",
-  "channel": "ぐるぐる【定点】",
-  "lang": "ja",
-  "addedAt": "2026-09-25"
- },
- {
-  "agent": "omen",
-  "map": "lotus",
-  "youtubeId": "7cV2tJYh27g",
-  "title": "【ロータス】オーメンにしかできない攻めで役立つワンウェイスモーク定点/Attack omen one way smoke",
-  "channel": "ぐるぐる【定点】",
-  "lang": "ja",
-  "addedAt": "2026-09-25"
- },
- {
   "agent": "phoenix",
   "map": "ascent",
   "youtubeId": "jDfGBPfd9Fw",
@@ -11167,5 +11095,15 @@
   "lang": "ja",
   "short": true,
   "addedAt": "2026-12-12"
+ },
+ {
+  "agent": "cypher",
+  "map": "haven",
+  "youtubeId": "7Tf-DOXhlIc",
+  "title": "【ヘイブン】【サイファー】Cサイト対リテイクで使えるワンウェイケージ！！ #valorant #vct #イモータル #切り抜き #ヴァロラント",
+  "channel": "京VALOチャンネル",
+  "lang": "ja",
+  "short": true,
+  "addedAt": "2026-12-13"
  }
 ]

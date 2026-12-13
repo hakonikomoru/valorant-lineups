@@ -5521,147 +5521,6 @@
     "tags": []
   },
   {
-    "id": "OkN1p94l4Lk",
-    "title": "ブリーズでヴァイパーを使うなら覚えておきたい定点",
-    "channel": "ぐるぐる【定点】",
-    "lang": "ja",
-    "agents": [
-      "viper"
-    ],
-    "maps": [
-      "breeze"
-    ],
-    "short": false,
-    "pro": "",
-    "creator": "",
-    "tags": []
-  },
-  {
-    "id": "RUe9Qvpsbq4",
-    "title": "サンセットのかんたん空爆＆スモークセットアップ定点【ヴァイパー】",
-    "channel": "ぐるぐる【定点】",
-    "lang": "ja",
-    "agents": [
-      "viper"
-    ],
-    "maps": [
-      "sunset"
-    ],
-    "short": false,
-    "pro": "",
-    "creator": "",
-    "tags": [
-      "setup",
-      "molly"
-    ]
-  },
-  {
-    "id": "5_kheJwhQ-A",
-    "title": "【アセント】攻撃でミッドとAサイトの敵にささるダブルショックダーツ定点【ソーヴァ】",
-    "channel": "ぐるぐる【定点】",
-    "lang": "ja",
-    "agents": [
-      "sova"
-    ],
-    "maps": [
-      "ascent"
-    ],
-    "short": false,
-    "pro": "",
-    "creator": "",
-    "tags": [
-      "attack"
-    ]
-  },
-  {
-    "id": "trXsiHoWlMU",
-    "title": "パールで使える便利なモッシュピット定点まとめ【ゲッコー】",
-    "channel": "ぐるぐる【定点】",
-    "lang": "ja",
-    "agents": [
-      "gekko"
-    ],
-    "maps": [
-      "pearl"
-    ],
-    "short": false,
-    "pro": "",
-    "creator": "",
-    "tags": [
-      "molly"
-    ]
-  },
-  {
-    "id": "RKxGauMgXis",
-    "title": "【アイスボックス】色々な設置妨害とA開幕ダブルショックダーツ定点【ソーヴァ】",
-    "channel": "ぐるぐる【定点】",
-    "lang": "ja",
-    "agents": [
-      "sova"
-    ],
-    "maps": [
-      "icebox"
-    ],
-    "short": false,
-    "pro": "",
-    "creator": "",
-    "tags": []
-  },
-  {
-    "id": "oW___xOX_60",
-    "title": "【ロータス】オーメンにしかできない守りで役立つワンウェイスモーク定点/Defense omen one way smoke",
-    "channel": "ぐるぐる【定点】",
-    "lang": "ja",
-    "agents": [
-      "omen"
-    ],
-    "maps": [
-      "lotus"
-    ],
-    "short": false,
-    "pro": "",
-    "creator": "",
-    "tags": [
-      "defense",
-      "oneway"
-    ]
-  },
-  {
-    "id": "3-uSjRQWAlo",
-    "title": "【パール】解除妨害ダブルショックダーツと罠破壊ダーツ定点【ソーヴァ】",
-    "channel": "ぐるぐる【定点】",
-    "lang": "ja",
-    "agents": [
-      "sova"
-    ],
-    "maps": [
-      "pearl"
-    ],
-    "short": false,
-    "pro": "",
-    "creator": "",
-    "tags": []
-  },
-  {
-    "id": "7cV2tJYh27g",
-    "title": "【ロータス】オーメンにしかできない攻めで役立つワンウェイスモーク定点/Attack omen one way smoke",
-    "channel": "ぐるぐる【定点】",
-    "lang": "ja",
-    "agents": [
-      "omen"
-    ],
-    "maps": [
-      "lotus"
-    ],
-    "short": false,
-    "pro": "",
-    "creator": "",
-    "tags": [
-      "attack",
-      "oneway"
-    ]
-  },
-  {
     "id": "jDfGBPfd9Fw",
     "title": "【定点】アセント フェニックス ホットハンド【VALORANT】【ゆっくり実況】",
     "channel": "くらしきです",
@@ -19270,6 +19129,25 @@
     ]
   },
   {
+    "id": "7Tf-DOXhlIc",
+    "title": "【ヘイブン】【サイファー】Cサイト対リテイクで使えるワンウェイケージ！！ #valorant #vct #イモータル #切り抜き #ヴァロラント",
+    "channel": "京VALOチャンネル",
+    "lang": "ja",
+    "agents": [
+      "cypher"
+    ],
+    "maps": [
+      "haven"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "retake",
+      "oneway"
+    ]
+  },
+  {
     "id": "gFa12N_hZf4",
     "title": "設置中の敵をULTで確殺！デッドロック最強ULT定点【アセント/デッドロック】",
     "channel": "【VALORANT 定点&小技】",
@@ -31914,24 +31792,6 @@
     ]
   },
   {
-    "id": "4Mvmft6UAeE",
-    "title": "【ヘイブン】インセンディアリー空爆定点【ブリムストーン】",
-    "channel": "ぐるぐる【定点】",
-    "lang": "ja",
-    "agents": [
-      "brimstone"
-    ],
-    "maps": [
-      "haven"
-    ],
-    "short": false,
-    "pro": "",
-    "creator": "",
-    "tags": [
-      "molly"
-    ]
-  },
-  {
     "id": "FzpZVJgV5uc",
     "title": "ヘイヴンのブリムストーン空爆決定版！全サイトでの様々な空爆を紹介！【VALORANT】",
     "channel": "白石 束-しらいし たばね-",
@@ -32829,25 +32689,6 @@
     ]
   },
   {
-    "id": "52MlKQFLwn4",
-    "title": "【ロータス】ナノスワームサイト内セットアップと空爆定点【キルジョイ】",
-    "channel": "ぐるぐる【定点】",
-    "lang": "ja",
-    "agents": [
-      "killjoy"
-    ],
-    "maps": [
-      "lotus"
-    ],
-    "short": false,
-    "pro": "",
-    "creator": "",
-    "tags": [
-      "setup",
-      "molly"
-    ]
-  },
-  {
     "id": "ruVdLQHP0PE",
     "title": "極端に攻めやすくなるナノスワーム/サンセット攻撃Aサイト【VALORANT】【ヴァロラント】 #Shorts #valorant #ヴァロラント",
     "channel": "。Beforeのゲーム実況研究室",
@@ -33419,24 +33260,6 @@
     ],
     "maps": [
       "corrode"
-    ],
-    "short": false,
-    "pro": "",
-    "creator": "",
-    "tags": [
-      "molly"
-    ]
-  },
-  {
-    "id": "9V9Cmm8XMFg",
-    "title": "【アセント】強いモッシュピット定点まとめ25選【ゲッコー】",
-    "channel": "ぐるぐる【定点】",
-    "lang": "ja",
-    "agents": [
-      "gekko"
-    ],
-    "maps": [
-      "ascent"
     ],
     "short": false,
     "pro": "",
