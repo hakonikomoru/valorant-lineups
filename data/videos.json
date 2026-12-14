@@ -19148,6 +19148,226 @@
     ]
   },
   {
+    "id": "aiF7BRQRCqc",
+    "title": "知らないと損！！サンセットBの裏見ワイヤー破壊ショックボルト定点 #valorant #ヴァロラント #sova #ソーヴァ #lineups",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "sunset"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "XUpuHErky6c",
+    "title": "FNC Cloud選手が使用！ヘイヴンCサイト屋根下に刺さる壊しづらい最強リコン定点 #valorant #ヴァロラント #vct #sova #ソーヴァ #lineups",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "haven"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "QhFZsymLFPA",
+    "title": "ENVY Paincakes選手が使用！ヘイヴンAショートの敵を後ろから索敵できる最強リコン定点 #valorant #ヴァロラント #vct #sova #ソーヴァ",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "haven"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "YlN7XrD9NEA",
+    "title": "ENVY exa選手が使用！サミットAサイトで使える最強ワンウェイケージ定点 #valorant #ヴァロラント #vct #cypher #サイファー #lineups",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "cypher"
+    ],
+    "maps": [
+      "summit"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "oneway"
+    ]
+  },
+  {
+    "id": "NvZIU9amEwI",
+    "title": "99％壊されない!?サンセットのミッドカウンターに使える最強ホウント定点 #valorant #ヴァロラント #fade #フェイド",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "fade"
+    ],
+    "maps": [
+      "sunset"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "3rjX64f1zQg",
+    "title": "ZETA eKo選手が使用！バインドB攻めで使える高くて壊しづらい最強ホウント定点 #valorant #ヴァロラント #vct #fade #フェイド #lineups",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "fade"
+    ],
+    "maps": [
+      "bind"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "attack"
+    ]
+  },
+  {
+    "id": "6U487ukrQVQ",
+    "title": "空中で捕獲!?バインドBウィンドウを降りたら発動する強制ブランコトラップ #valorant #ヴァロラント #veto #ヴィトー #lineups",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "veto"
+    ],
+    "maps": [
+      "bind"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "FW1ohKNP1fc",
+    "title": "Gekko Post-Plant Molly Lineup for B Site on Summit",
+    "channel": "ItsDANYGEN - Best Lineups & Clips",
+    "lang": "en",
+    "agents": [
+      "gekko"
+    ],
+    "maps": [
+      "summit"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "postplant",
+      "molly"
+    ]
+  },
+  {
+    "id": "ex682YS4ORE",
+    "title": "ワイヤー完全対策！サンセットBメインのワイヤーを壊せる最強ショックボルト定点 #valorant #ヴァロラント #sova #ソーヴァ",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "sunset"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "7HxwnvqFduA",
+    "title": "【キモすぎ‼】ロータスサイファー最強キモワイヤーセットアップ1選【VALORANT / ヴァロラント】【Vtuber】",
+    "channel": "T41【オーディンの人】",
+    "lang": "ja",
+    "agents": [
+      "cypher"
+    ],
+    "maps": [
+      "lotus"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "setup"
+    ]
+  },
+  {
+    "id": "xqlvJ3M1MDQ",
+    "title": "Brim Post-Plant Molly Lineup For A Default on Bind",
+    "channel": "ItsDANYGEN - Best Lineups & Clips",
+    "lang": "en",
+    "agents": [
+      "brimstone"
+    ],
+    "maps": [
+      "bind"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "postplant",
+      "molly"
+    ]
+  },
+  {
+    "id": "wusGzkGhfIY",
+    "title": "Summit Control Mid Wall Shock-Bolt #valorant #lineup #summit #sova",
+    "channel": "Valomate | VALORANT Lineups App",
+    "lang": "en",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "summit"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "MUS1Ce6Tbbk",
+    "title": "Haven - KAY/O Lineups",
+    "channel": "maxWELL Lineup-Larry",
+    "lang": "en",
+    "agents": [
+      "kayo"
+    ],
+    "maps": [
+      "haven"
+    ],
+    "short": false,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
     "id": "gFa12N_hZf4",
     "title": "設置中の敵をULTで確殺！デッドロック最強ULT定点【アセント/デッドロック】",
     "channel": "【VALORANT 定点&小技】",
