@@ -18635,24 +18635,6 @@
     ]
   },
   {
-    "id": "ZG2NNP7sUoU",
-    "title": "【ワンランク上がる⁉】バインドサイファー最強ワイヤーセットアップ【VALORANT / ヴァロラント】【Vtuber】",
-    "channel": "T41【オーディンの人】",
-    "lang": "ja",
-    "agents": [
-      "cypher"
-    ],
-    "maps": [
-      "bind"
-    ],
-    "short": true,
-    "pro": "",
-    "creator": "",
-    "tags": [
-      "setup"
-    ]
-  },
-  {
     "id": "X_osB7yCquE",
     "title": "敵リスにTPできる!?サンセットで使える裏取りゲートクラッシュ定点 #valorant #ヴァロラント #yoru #ヨル",
     "channel": "【VALORANT 定点&小技】",
@@ -18772,25 +18754,6 @@
     "tags": [
       "postplant",
       "molly"
-    ]
-  },
-  {
-    "id": "s_1zW7KPcvc",
-    "title": "【最強】サンセットサイファー最強ワンウェイケージセットアップ【VALORANT / ヴァロラント】【Vtuber】",
-    "channel": "T41【オーディンの人】",
-    "lang": "ja",
-    "agents": [
-      "cypher"
-    ],
-    "maps": [
-      "sunset"
-    ],
-    "short": true,
-    "pro": "",
-    "creator": "",
-    "tags": [
-      "oneway",
-      "setup"
     ]
   },
   {
@@ -18920,24 +18883,6 @@
     ]
   },
   {
-    "id": "ScacpyvqZbM",
-    "title": "【対策必須‼】サンセットサイファー最強キモワイヤーセットアップ1戦【VALORANT / ヴァロラント】【Vtuber】",
-    "channel": "T41【オーディンの人】",
-    "lang": "ja",
-    "agents": [
-      "cypher"
-    ],
-    "maps": [
-      "sunset"
-    ],
-    "short": true,
-    "pro": "",
-    "creator": "",
-    "tags": [
-      "setup"
-    ]
-  },
-  {
     "id": "uckViewoWrw",
     "title": "BRIMSTONE POSTPLANT LINEUP FOR ABYSS A BRIDGE",
     "channel": "ItsDANYGEN - Best Lineups & Clips",
@@ -18953,24 +18898,6 @@
     "creator": "",
     "tags": [
       "postplant"
-    ]
-  },
-  {
-    "id": "JD2I6kh7VQY",
-    "title": "【対策必須‼】サンセットAサイト最強サイファーワイヤーセットアップ1選【VALORANT / ヴァロラント】【Vtuber】",
-    "channel": "T41【オーディンの人】",
-    "lang": "ja",
-    "agents": [
-      "cypher"
-    ],
-    "maps": [
-      "sunset"
-    ],
-    "short": true,
-    "pro": "",
-    "creator": "",
-    "tags": [
-      "setup"
     ]
   },
   {
@@ -19108,24 +19035,6 @@
     "creator": "",
     "tags": [
       "molly"
-    ]
-  },
-  {
-    "id": "IhzoaJHMeis",
-    "title": "【クロス‼】ヘイブンサイファー最強クロスワイヤーセットアップ1戦【VALORANT / ヴァロラント】【Vtuber】",
-    "channel": "T41【オーディンの人】",
-    "lang": "ja",
-    "agents": [
-      "cypher"
-    ],
-    "maps": [
-      "haven"
-    ],
-    "short": true,
-    "pro": "",
-    "creator": "",
-    "tags": [
-      "setup"
     ]
   },
   {
@@ -19363,6 +19272,177 @@
       "haven"
     ],
     "short": false,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "INqRK_onCXM",
+    "title": "AからBを索敵!?サンセットで使えるおしゃれ最強リコン定点 #valorant #ヴァロラント #sova #ソーヴァ",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "sunset"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "uYNyxA3OJ3E",
+    "title": "G2 trent選手が使用！バインドBサイト全体が映るカウンター＆リテイク用ホウント定点 #valorant #ヴァロラント #vct #fade #フェイド",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "fade"
+    ],
+    "maps": [
+      "bind"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "retake"
+    ]
+  },
+  {
+    "id": "RD7VBSfa_b0",
+    "title": "着弾まで11秒!?サミットで使える超時間差異次元軌道リコン定点 #valorant #ヴァロラント #sova #ソーヴァ",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "summit"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "9TRG2BXG0Kk",
+    "title": "VCT2026年フェイドの定点アビリティ総まとめ【バインド】",
+    "channel": "いわた【VCTで使われたアビリティ再現】",
+    "lang": "ja",
+    "agents": [
+      "fade"
+    ],
+    "maps": [
+      "bind"
+    ],
+    "short": false,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "TM3J2XIx_dQ",
+    "title": "SRB kyu選手が使用！バインドBサイト全体が映る高くて壊しづらい最強ホウント定点 #valorant #ヴァロラント #vct #fade #フェイド",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "fade"
+    ],
+    "maps": [
+      "bind"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "MoahHK5iJnM",
+    "title": "チェンバー完全対策！バインドで使える裏見トラップ破壊ショックボルト定点 #valorant #ヴァロラント #sova #ソーヴァ",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "sova",
+      "chamber"
+    ],
+    "maps": [
+      "bind"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "0Yc_ZfiwpuA",
+    "title": "Gekko Post-Plant Molly Lineup for A Box on Sunset",
+    "channel": "ItsDANYGEN - Best Lineups & Clips",
+    "lang": "en",
+    "agents": [
+      "gekko"
+    ],
+    "maps": [
+      "sunset"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "postplant",
+      "molly"
+    ]
+  },
+  {
+    "id": "dcSwyXMmmOo",
+    "title": "Brim Post-Plant Molly Lineup For A Tripple Box on Bind",
+    "channel": "ItsDANYGEN - Best Lineups & Clips",
+    "lang": "en",
+    "agents": [
+      "brimstone"
+    ],
+    "maps": [
+      "bind"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "postplant",
+      "molly"
+    ]
+  },
+  {
+    "id": "hCh0mRLbMMQ",
+    "title": "【分断!?】アビスの最強サイファーワイヤーセットアップ【VALORANT / ヴァロラント】【Vtuber】",
+    "channel": "T41【オーディンの人】",
+    "lang": "ja",
+    "agents": [
+      "cypher"
+    ],
+    "maps": [
+      "abyss"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "setup"
+    ]
+  },
+  {
+    "id": "XTgqWmO6a7s",
+    "title": "BREEZE B MAIN VIPER SMOKE #valorant #lineup #breeze",
+    "channel": "Valomate | VALORANT Lineups App",
+    "lang": "en",
+    "agents": [
+      "viper"
+    ],
+    "maps": [
+      "breeze"
+    ],
+    "short": true,
     "pro": "",
     "creator": "",
     "tags": []

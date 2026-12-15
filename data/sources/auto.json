@@ -10808,16 +10808,6 @@
   "addedAt": "2026-12-09"
  },
  {
-  "agent": "cypher",
-  "map": "bind",
-  "youtubeId": "ZG2NNP7sUoU",
-  "title": "【ワンランク上がる⁉】バインドサイファー最強ワイヤーセットアップ【VALORANT / ヴァロラント】【Vtuber】",
-  "channel": "T41【オーディンの人】",
-  "lang": "ja",
-  "short": true,
-  "addedAt": "2026-12-09"
- },
- {
   "agent": "yoru",
   "map": "sunset",
   "youtubeId": "X_osB7yCquE",
@@ -10884,16 +10874,6 @@
   "title": "Easy KillJoy Post-Plant Molly Lineup for A Box on Ascent",
   "channel": "ItsDANYGEN - Best Lineups & Clips",
   "lang": "en",
-  "short": true,
-  "addedAt": "2026-12-10"
- },
- {
-  "agent": "cypher",
-  "map": "sunset",
-  "youtubeId": "s_1zW7KPcvc",
-  "title": "【最強】サンセットサイファー最強ワンウェイケージセットアップ【VALORANT / ヴァロラント】【Vtuber】",
-  "channel": "T41【オーディンの人】",
-  "lang": "ja",
   "short": true,
   "addedAt": "2026-12-10"
  },
@@ -10968,32 +10948,12 @@
   "addedAt": "2026-12-11"
  },
  {
-  "agent": "cypher",
-  "map": "sunset",
-  "youtubeId": "ScacpyvqZbM",
-  "title": "【対策必須‼】サンセットサイファー最強キモワイヤーセットアップ1戦【VALORANT / ヴァロラント】【Vtuber】",
-  "channel": "T41【オーディンの人】",
-  "lang": "ja",
-  "short": true,
-  "addedAt": "2026-12-11"
- },
- {
   "agent": "brimstone",
   "map": "abyss",
   "youtubeId": "uckViewoWrw",
   "title": "BRIMSTONE POSTPLANT LINEUP FOR ABYSS A BRIDGE",
   "channel": "ItsDANYGEN - Best Lineups & Clips",
   "lang": "en",
-  "short": true,
-  "addedAt": "2026-12-11"
- },
- {
-  "agent": "cypher",
-  "map": "sunset",
-  "youtubeId": "JD2I6kh7VQY",
-  "title": "【対策必須‼】サンセットAサイト最強サイファーワイヤーセットアップ1選【VALORANT / ヴァロラント】【Vtuber】",
-  "channel": "T41【オーディンの人】",
-  "lang": "ja",
   "short": true,
   "addedAt": "2026-12-11"
  },
@@ -11082,16 +11042,6 @@
   "youtubeId": "KT18-NdlfsQ",
   "title": "【バインド】【ブリムストーン】定点無しで撃てるウルト空爆テクニック！！ #valorant #vct #イモータル #切り抜き #ヴァロラント",
   "channel": "京VALOチャンネル",
-  "lang": "ja",
-  "short": true,
-  "addedAt": "2026-12-12"
- },
- {
-  "agent": "cypher",
-  "map": "haven",
-  "youtubeId": "IhzoaJHMeis",
-  "title": "【クロス‼】ヘイブンサイファー最強クロスワイヤーセットアップ1戦【VALORANT / ヴァロラント】【Vtuber】",
-  "channel": "T41【オーディンの人】",
   "lang": "ja",
   "short": true,
   "addedAt": "2026-12-12"
@@ -11234,5 +11184,114 @@
   "channel": "maxWELL Lineup-Larry",
   "lang": "en",
   "addedAt": "2026-12-14"
+ },
+ {
+  "agent": "sova",
+  "map": "sunset",
+  "youtubeId": "INqRK_onCXM",
+  "title": "AからBを索敵!?サンセットで使えるおしゃれ最強リコン定点 #valorant #ヴァロラント #sova #ソーヴァ",
+  "channel": "【VALORANT 定点&小技】",
+  "lang": "ja",
+  "short": true,
+  "addedAt": "2026-12-15"
+ },
+ {
+  "agent": "fade",
+  "map": "bind",
+  "youtubeId": "uYNyxA3OJ3E",
+  "title": "G2 trent選手が使用！バインドBサイト全体が映るカウンター＆リテイク用ホウント定点 #valorant #ヴァロラント #vct #fade #フェイド",
+  "channel": "【VALORANT 定点&小技】",
+  "lang": "ja",
+  "short": true,
+  "addedAt": "2026-12-15"
+ },
+ {
+  "agent": "sova",
+  "map": "summit",
+  "youtubeId": "RD7VBSfa_b0",
+  "title": "着弾まで11秒!?サミットで使える超時間差異次元軌道リコン定点 #valorant #ヴァロラント #sova #ソーヴァ",
+  "channel": "【VALORANT 定点&小技】",
+  "lang": "ja",
+  "short": true,
+  "addedAt": "2026-12-15"
+ },
+ {
+  "agent": "fade",
+  "map": "bind",
+  "youtubeId": "9TRG2BXG0Kk",
+  "title": "VCT2026年フェイドの定点アビリティ総まとめ【バインド】",
+  "channel": "いわた【VCTで使われたアビリティ再現】",
+  "lang": "ja",
+  "addedAt": "2026-12-15"
+ },
+ {
+  "agent": "fade",
+  "map": "bind",
+  "youtubeId": "TM3J2XIx_dQ",
+  "title": "SRB kyu選手が使用！バインドBサイト全体が映る高くて壊しづらい最強ホウント定点 #valorant #ヴァロラント #vct #fade #フェイド",
+  "channel": "【VALORANT 定点&小技】",
+  "lang": "ja",
+  "short": true,
+  "addedAt": "2026-12-15"
+ },
+ {
+  "agent": "sova",
+  "map": "bind",
+  "youtubeId": "MoahHK5iJnM",
+  "title": "チェンバー完全対策！バインドで使える裏見トラップ破壊ショックボルト定点 #valorant #ヴァロラント #sova #ソーヴァ",
+  "channel": "【VALORANT 定点&小技】",
+  "lang": "ja",
+  "short": true,
+  "addedAt": "2026-12-15"
+ },
+ {
+  "agent": "chamber",
+  "map": "bind",
+  "youtubeId": "MoahHK5iJnM",
+  "title": "チェンバー完全対策！バインドで使える裏見トラップ破壊ショックボルト定点 #valorant #ヴァロラント #sova #ソーヴァ",
+  "channel": "【VALORANT 定点&小技】",
+  "lang": "ja",
+  "short": true,
+  "addedAt": "2026-12-15"
+ },
+ {
+  "agent": "gekko",
+  "map": "sunset",
+  "youtubeId": "0Yc_ZfiwpuA",
+  "title": "Gekko Post-Plant Molly Lineup for A Box on Sunset",
+  "channel": "ItsDANYGEN - Best Lineups & Clips",
+  "lang": "en",
+  "short": true,
+  "addedAt": "2026-12-15"
+ },
+ {
+  "agent": "brimstone",
+  "map": "bind",
+  "youtubeId": "dcSwyXMmmOo",
+  "title": "Brim Post-Plant Molly Lineup For A Tripple Box on Bind",
+  "channel": "ItsDANYGEN - Best Lineups & Clips",
+  "lang": "en",
+  "short": true,
+  "addedAt": "2026-12-15"
+ },
+ {
+  "agent": "cypher",
+  "map": "abyss",
+  "youtubeId": "hCh0mRLbMMQ",
+  "title": "【分断!?】アビスの最強サイファーワイヤーセットアップ【VALORANT / ヴァロラント】【Vtuber】",
+  "channel": "T41【オーディンの人】",
+  "lang": "ja",
+  "short": true,
+  "addedAt": "2026-12-15"
+ },
+ {
+  "agent": "viper",
+  "map": "breeze",
+  "youtubeId": "XTgqWmO6a7s",
+  "title": "BREEZE B MAIN VIPER SMOKE #valorant #lineup #breeze",
+  "channel": "Valomate | VALORANT Lineups App",
+  "lang": "en",
+  "short": true,
+  "addedAt": "2026-12-15"
  }
 ]
