@@ -1,21 +1,12 @@
 [
   {
-    "id": 3182,
-    "slug": "china-kickoff-2027",
-    "year": 2027,
-    "region": "china",
-    "name": "VCT 2027 China Kickoff",
-    "short": "China Kickoff",
-    "start": "2027-01-01"
-  },
-  {
     "id": 3181,
     "slug": "pacific-kickoff-2027",
     "year": 2027,
     "region": "pacific",
     "name": "VCT 2027 Pacific Kickoff",
     "short": "Pacific Kickoff",
-    "start": "2027-01-12"
+    "start": "2027-01-11"
   },
   {
     "id": 3176,
@@ -33,7 +24,7 @@
     "region": "americas",
     "name": "VCT 2027 Americas Kickoff",
     "short": "Americas Kickoff",
-    "start": "2027-01-15"
+    "start": "2027-01-14"
   },
   {
     "id": 3161,
@@ -42,7 +33,7 @@
     "region": "international",
     "name": "Masters Seoul 2027",
     "short": "Masters Seoul",
-    "start": "2027-02-20"
+    "start": "2027-02-19"
   },
   {
     "id": 3162,
@@ -60,6 +51,15 @@
     "region": "international",
     "name": "VALORANT Champions 2027",
     "short": "Champions",
-    "start": "2027-09-16"
+    "start": "2027-09-15"
+  },
+  {
+    "id": 3182,
+    "slug": "china-kickoff-2027",
+    "year": 2027,
+    "region": "china",
+    "name": "VCT 2027 China Kickoff",
+    "short": "China Kickoff",
+    "start": "2027-12-31"
   }
 ]
