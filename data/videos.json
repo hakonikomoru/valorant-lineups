@@ -1168,24 +1168,6 @@
     ]
   },
   {
-    "id": "pCtkpLa7oOg",
-    "title": "【ワンランク上がる！】サミット最強キモサイファーワイヤーセットアップ1選【VALORANT / ヴァロラント】【Vtuber】",
-    "channel": "T41【オーディンの人】",
-    "lang": "ja",
-    "agents": [
-      "cypher"
-    ],
-    "maps": [
-      "summit"
-    ],
-    "short": true,
-    "pro": "",
-    "creator": "",
-    "tags": [
-      "setup"
-    ]
-  },
-  {
     "id": "ziEAmk3N2mE",
     "title": "【ワンランク上がる】アセント攻め最強キモサイファーカメラセットアップ4選【VALORANT / ヴァロラント】【Vtuber】",
     "channel": "T41【オーディンの人】",
@@ -18617,24 +18599,6 @@
     ]
   },
   {
-    "id": "wttNsio8Za0",
-    "title": "【クロス⁉】サミットサイファー最強ワイヤーセットアップ【VALORANT / ヴァロラント】【Vtuber】",
-    "channel": "T41【オーディンの人】",
-    "lang": "ja",
-    "agents": [
-      "cypher"
-    ],
-    "maps": [
-      "summit"
-    ],
-    "short": true,
-    "pro": "",
-    "creator": "",
-    "tags": [
-      "setup"
-    ]
-  },
-  {
     "id": "X_osB7yCquE",
     "title": "敵リスにTPできる!?サンセットで使える裏取りゲートクラッシュ定点 #valorant #ヴァロラント #yoru #ヨル",
     "channel": "【VALORANT 定点&小技】",
@@ -20568,6 +20532,175 @@
     ],
     "maps": [
       "summit"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "p7kjFdxrEiE",
+    "title": "【サンセット】【フェニックス】Aメインカウンターセットアップ！！#valorant #vct #イモータル #切り抜き #ヴァロラント",
+    "channel": "京VALOチャンネル",
+    "lang": "ja",
+    "agents": [
+      "phoenix"
+    ],
+    "maps": [
+      "sunset"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "setup"
+    ]
+  },
+  {
+    "id": "ZNDzeVRvR5Q",
+    "title": "一瞬で逆サイトへ!?サンセットB→Aローテート最強ゲートクラッシュ定点 #valorant #ヴァロラント #yoru #ヨル",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "yoru"
+    ],
+    "maps": [
+      "sunset"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "qz1MtyOqJHI",
+    "title": "Lotus A Rubble Haunt Lineup | Fade Defense Recon #valorant #lineups #fade",
+    "channel": "Valomate | VALORANT Lineups App",
+    "lang": "en",
+    "agents": [
+      "fade"
+    ],
+    "maps": [
+      "lotus"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "defense"
+    ]
+  },
+  {
+    "id": "ZNHZwukH-Mg",
+    "title": "【実は便利⁉️】サンセットBサイトの使いやすくて便利なサイファーワンウェイケージセットアップ1選【VALORANT / ヴァロラント】【Vtuber】",
+    "channel": "T41【オーディンの人】",
+    "lang": "ja",
+    "agents": [
+      "cypher"
+    ],
+    "maps": [
+      "sunset"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "oneway",
+      "setup"
+    ]
+  },
+  {
+    "id": "vCIHfxSRfwk",
+    "title": "Haven A Site Retake Recon Lineup | Sova from A Link #valorant #lineups #sova #haven #valomate",
+    "channel": "Valomate | VALORANT Lineups App",
+    "lang": "en",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "haven"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "retake"
+    ]
+  },
+  {
+    "id": "h-4M-CHJueA",
+    "title": "All 18 Fade Lineups on Abyss | VALORANT",
+    "channel": "Valomate | VALORANT Lineups App",
+    "lang": "en",
+    "agents": [
+      "fade"
+    ],
+    "maps": [
+      "abyss"
+    ],
+    "short": false,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "0HFYrBTilvU",
+    "title": "EF echo選手が使用！カロードBロビーの敵に当たる99％バレない最強フラッシュ定点 #valorant #ヴァロラント #vct #vyse #ヴァイス",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "vyse"
+    ],
+    "maps": [
+      "corrode"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "bM7A1BBC1MQ",
+    "title": "ENVY Paincakes選手が使用！ヘイヴンCロングの敵を後ろから映す最強リコン定点 #valorant #ヴァロラント #vct #sova #ソーヴァ",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "haven"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "Fca-SsBGC14",
+    "title": "電線上に乗る!?バインドAショートカウンター最強ホウント定点 #valorant #ヴァロラント #fade #フェイド",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "fade"
+    ],
+    "maps": [
+      "bind"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "5YTF2ln6CeU",
+    "title": "YFP flyuh選手が使用！アビスAメインをマップ外から索敵できる最強リコン定点 #valorant #ヴァロラント #vct #sova #ソーヴァ",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "abyss"
     ],
     "short": true,
     "pro": "",
