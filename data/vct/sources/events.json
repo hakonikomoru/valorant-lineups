@@ -1,14 +1,5 @@
 [
   {
-    "id": 3182,
-    "slug": "china-kickoff-2027",
-    "year": 2027,
-    "region": "china",
-    "name": "VCT 2027 China Kickoff",
-    "short": "China Kickoff",
-    "start": "2027-01-01"
-  },
-  {
     "id": 3181,
     "slug": "pacific-kickoff-2027",
     "year": 2027,
@@ -16,6 +7,15 @@
     "name": "VCT 2027 Pacific Kickoff",
     "short": "Pacific Kickoff",
     "start": "2027-01-11"
+  },
+  {
+    "id": 3182,
+    "slug": "china-kickoff-2027",
+    "year": 2027,
+    "region": "china",
+    "name": "VCT 2027 China Kickoff",
+    "short": "China Kickoff",
+    "start": "2027-01-13"
   },
   {
     "id": 3176,
