@@ -21139,6 +21139,198 @@
     ]
   },
   {
+    "id": "zdsUdTZYrP8",
+    "title": "BBL Loita選手が使用！アビスBで使える解除阻止インセンディアリー定点 #valorant #ヴァロラント #vct #brimstone #ブリムストーン",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "brimstone"
+    ],
+    "maps": [
+      "abyss"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "postplant",
+      "molly"
+    ]
+  },
+  {
+    "id": "H-YZJXZ082g",
+    "title": "M8 Boaster選手が使用！カロードBサイト全体が映る最強リコン定点 #valorant #ヴァロラント #vct #sova #ソーヴァ",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "corrode"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "5pfjwDTIOAU",
+    "title": "敵を一方的に撃てる!?サミットAリンクで使える最強ワンウェイ壁 #valorant #ヴァロラント #sage #セージ",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "sage"
+    ],
+    "maps": [
+      "summit"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "oneway"
+    ]
+  },
+  {
+    "id": "zAhZvm101Lw",
+    "title": "簡単で覚えやすい！サンセットAサイト設置阻止やリテイクに使える最強ホットハンド定点 #valorant #ヴァロラント #phoenix #フェニックス",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "phoenix"
+    ],
+    "maps": [
+      "sunset"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "retake",
+      "molly"
+    ]
+  },
+  {
+    "id": "rXlobHD_jTU",
+    "title": "RRQ xavi8k選手が使用！ヘイヴンAロビー＆ガーデンが映るULT合わせ最強リコン定点 #valorant #ヴァロラント #vct #sova #ソーヴァ",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "haven"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "t4JAKXAWTxY",
+    "title": "Easy KAY/O Postplant Molly for B Site on Summit",
+    "channel": "ItsDANYGEN - Best Lineups & Clips",
+    "lang": "en",
+    "agents": [
+      "kayo"
+    ],
+    "maps": [
+      "summit"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "postplant",
+      "molly"
+    ]
+  },
+  {
+    "id": "TssSNo5tT7w",
+    "title": "【リテイク不可能⁉】サンセットサイファー攻め最強ワンウェイケージセットアップ【VALORANT / ヴァロラント】",
+    "channel": "T41【オーディンの人】",
+    "lang": "ja",
+    "agents": [
+      "cypher"
+    ],
+    "maps": [
+      "sunset"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "attack",
+      "retake",
+      "oneway",
+      "setup"
+    ]
+  },
+  {
+    "id": "Rl7XKi7LSk8",
+    "title": "Summit Control Mid Wall Shock-Bolt #valorant #lineup #summit #sova",
+    "channel": "Valomate | VALORANT Lineups App",
+    "lang": "en",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "summit"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "i4fBqcisJuE",
+    "title": "All 12 Brimstone Lineups on Ascent | VALORANT",
+    "channel": "Valomate | VALORANT Lineups App",
+    "lang": "en",
+    "agents": [
+      "brimstone"
+    ],
+    "maps": [
+      "ascent"
+    ],
+    "short": false,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "74wrDFbJP98",
+    "title": "フェイド　サミット　定点集",
+    "channel": "ガンダムMk-V",
+    "lang": "ja",
+    "agents": [
+      "fade"
+    ],
+    "maps": [
+      "summit"
+    ],
+    "short": false,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "nsRmFB-PcYc",
+    "title": "フェイド　ロータス　定点集",
+    "channel": "ガンダムMk-V",
+    "lang": "ja",
+    "agents": [
+      "fade"
+    ],
+    "maps": [
+      "lotus"
+    ],
+    "short": false,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
     "id": "gFa12N_hZf4",
     "title": "設置中の敵をULTで確殺！デッドロック最強ULT定点【アセント/デッドロック】",
     "channel": "【VALORANT 定点&小技】",
