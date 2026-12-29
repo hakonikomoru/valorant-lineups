@@ -11824,16 +11824,6 @@
   "addedAt": "2026-12-22"
  },
  {
-  "agent": "sova",
-  "map": "haven",
-  "youtubeId": "woSSfRubjPc",
-  "title": "Haven Round Start Recon | Sova A Lobby #valorant #lineups #sova #valomate",
-  "channel": "Valomate | VALORANT Lineups App",
-  "lang": "en",
-  "short": true,
-  "addedAt": "2026-12-22"
- },
- {
   "agent": "phoenix",
   "map": "sunset",
   "youtubeId": "SrzIW8h_qSE",
@@ -11953,32 +11943,12 @@
   "addedAt": "2026-12-24"
  },
  {
-  "agent": "fade",
-  "map": "lotus",
-  "youtubeId": "qz1MtyOqJHI",
-  "title": "Lotus A Rubble Haunt Lineup | Fade Defense Recon #valorant #lineups #fade",
-  "channel": "Valomate | VALORANT Lineups App",
-  "lang": "en",
-  "short": true,
-  "addedAt": "2026-12-24"
- },
- {
   "agent": "cypher",
   "map": "sunset",
   "youtubeId": "ZNHZwukH-Mg",
   "title": "【実は便利⁉️】サンセットBサイトの使いやすくて便利なサイファーワンウェイケージセットアップ1選【VALORANT / ヴァロラント】【Vtuber】",
   "channel": "T41【オーディンの人】",
   "lang": "ja",
-  "short": true,
-  "addedAt": "2026-12-24"
- },
- {
-  "agent": "sova",
-  "map": "haven",
-  "youtubeId": "vCIHfxSRfwk",
-  "title": "Haven A Site Retake Recon Lineup | Sova from A Link #valorant #lineups #sova #haven #valomate",
-  "channel": "Valomate | VALORANT Lineups App",
-  "lang": "en",
   "short": true,
   "addedAt": "2026-12-24"
  },
@@ -12132,16 +12102,6 @@
   "addedAt": "2026-12-25"
  },
  {
-  "agent": "fade",
-  "map": "split",
-  "youtubeId": "Swfn5lB7gfI",
-  "title": "Clear A Site Before You Push | Split Fade Lineup #valorant #lineups #fade #split #valomate",
-  "channel": "Valomate | VALORANT Lineups App",
-  "lang": "en",
-  "short": true,
-  "addedAt": "2026-12-25"
- },
- {
   "agent": "viper",
   "map": "abyss",
   "youtubeId": "NBUoA5VnMiE",
@@ -12259,26 +12219,6 @@
   "addedAt": "2026-12-26"
  },
  {
-  "agent": "sova",
-  "map": "abyss",
-  "youtubeId": "Gf-S-oipHMI",
-  "title": "Abyss B Site Recon Lineup | Sova from B Main #valorant #lineups #sova  #valomate",
-  "channel": "Valomate | VALORANT Lineups App",
-  "lang": "en",
-  "short": true,
-  "addedAt": "2026-12-26"
- },
- {
-  "agent": "viper",
-  "map": "lotus",
-  "youtubeId": "CxpMVmTw23Y",
-  "title": "Lotus C One Way | Viper Poison Cloud Setup #valorant #lineups #viper #lotus #valomate",
-  "channel": "Valomate | VALORANT Lineups App",
-  "lang": "en",
-  "short": true,
-  "addedAt": "2026-12-26"
- },
- {
   "agent": "brimstone",
   "map": "abyss",
   "youtubeId": "zdsUdTZYrP8",
@@ -12349,16 +12289,6 @@
   "addedAt": "2026-12-27"
  },
  {
-  "agent": "sova",
-  "map": "summit",
-  "youtubeId": "Rl7XKi7LSk8",
-  "title": "Summit Control Mid Wall Shock-Bolt #valorant #lineup #summit #sova",
-  "channel": "Valomate | VALORANT Lineups App",
-  "lang": "en",
-  "short": true,
-  "addedAt": "2026-12-27"
- },
- {
   "agent": "brimstone",
   "map": "ascent",
   "youtubeId": "i4fBqcisJuE",
@@ -12384,5 +12314,93 @@
   "channel": "ガンダムMk-V",
   "lang": "ja",
   "addedAt": "2026-12-27"
+ },
+ {
+  "agent": "skye",
+  "map": "bind",
+  "youtubeId": "O8N0RhvZ-I8",
+  "title": "敵だけに当たる！バインドBロングで使える操作不要フラッシュ定点 #valorant #ヴァロラント #skye #スカイ",
+  "channel": "【VALORANT 定点&小技】",
+  "lang": "ja",
+  "short": true,
+  "addedAt": "2026-12-29"
+ },
+ {
+  "agent": "brimstone",
+  "map": "corrode",
+  "youtubeId": "G-SR_6sPjiQ",
+  "title": "BRIMSTONE POSTPLANT LINEUP for A DEFAULT on CORRODE",
+  "channel": "ItsDANYGEN - Best Lineups & Clips",
+  "lang": "en",
+  "short": true,
+  "addedAt": "2026-12-29"
+ },
+ {
+  "agent": "tejo",
+  "map": "bind",
+  "youtubeId": "A-6IQcsU0mA",
+  "title": "【VALORANT】これを覚えれば強い！バインドのテホ定点集！",
+  "channel": "JUMP ON GAMES",
+  "lang": "ja",
+  "addedAt": "2026-12-29"
+ },
+ {
+  "agent": "sova",
+  "map": "haven",
+  "youtubeId": "NGxuKCNQaOo",
+  "title": "RRQ xavi8k選手が使用！ヘイヴンAサイト＋CT側が映る最強リコン定点 #valorant #ヴァロラント #vct #sova #ソーヴァ",
+  "channel": "【VALORANT 定点&小技】",
+  "lang": "ja",
+  "short": true,
+  "addedAt": "2026-12-29"
+ },
+ {
+  "agent": "sova",
+  "map": "sunset",
+  "youtubeId": "rkmR28dFfcs",
+  "title": "空中の旗に刺さる!?サンセットAメイン最強リコン定点 #valorant #ヴァロラント #sova #ソーヴァ",
+  "channel": "【VALORANT 定点&小技】",
+  "lang": "ja",
+  "short": true,
+  "addedAt": "2026-12-29"
+ },
+ {
+  "agent": "cypher",
+  "map": "summit",
+  "youtubeId": "BNnm7jssljc",
+  "title": "SP Laz選手が使用！サミットAサイトで敵を一方的に撃てる最強ワンウェイケージ定点 #valorant #ヴァロラント #vct #cypher #サイファー",
+  "channel": "【VALORANT 定点&小技】",
+  "lang": "ja",
+  "short": true,
+  "addedAt": "2026-12-29"
+ },
+ {
+  "agent": "fade",
+  "map": "split",
+  "youtubeId": "1eHK7Ay18lI",
+  "title": "Clear Split A Main Before You Push | Fade Haunt Lineup #valorant #lineups #fade #split",
+  "channel": "Valomate | VALORANT Lineups App",
+  "lang": "en",
+  "short": true,
+  "addedAt": "2026-12-29"
+ },
+ {
+  "agent": "cypher",
+  "map": "lotus",
+  "youtubeId": "ykhFC4FQfmg",
+  "title": "【イニシ絶望⁉】ロータスサイファー最強キモワイヤーセットアップ【VALORANT / ヴァロラント】",
+  "channel": "T41【オーディンの人】",
+  "lang": "ja",
+  "short": true,
+  "addedAt": "2026-12-29"
+ },
+ {
+  "agent": "fade",
+  "map": "bind",
+  "youtubeId": "QPf9QaRXZTo",
+  "title": "Bind - Fade Lineups",
+  "channel": "maxWELL Lineup-Larry",
+  "lang": "en",
+  "addedAt": "2026-12-29"
  }
 ]

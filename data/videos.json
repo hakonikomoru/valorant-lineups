@@ -20351,22 +20351,6 @@
     ]
   },
   {
-    "id": "woSSfRubjPc",
-    "title": "Haven Round Start Recon | Sova A Lobby #valorant #lineups #sova #valomate",
-    "channel": "Valomate | VALORANT Lineups App",
-    "lang": "en",
-    "agents": [
-      "sova"
-    ],
-    "maps": [
-      "haven"
-    ],
-    "short": true,
-    "pro": "",
-    "creator": "",
-    "tags": []
-  },
-  {
     "id": "SrzIW8h_qSE",
     "title": "大量キルも狙える!?サンセットAメイン手前最強ホットハンド定点 #valorant #ヴァロラント #phoenix #フェニックス",
     "channel": "【VALORANT 定点&小技】",
@@ -20573,24 +20557,6 @@
     "tags": []
   },
   {
-    "id": "qz1MtyOqJHI",
-    "title": "Lotus A Rubble Haunt Lineup | Fade Defense Recon #valorant #lineups #fade",
-    "channel": "Valomate | VALORANT Lineups App",
-    "lang": "en",
-    "agents": [
-      "fade"
-    ],
-    "maps": [
-      "lotus"
-    ],
-    "short": true,
-    "pro": "",
-    "creator": "",
-    "tags": [
-      "defense"
-    ]
-  },
-  {
     "id": "ZNHZwukH-Mg",
     "title": "【実は便利⁉️】サンセットBサイトの使いやすくて便利なサイファーワンウェイケージセットアップ1選【VALORANT / ヴァロラント】【Vtuber】",
     "channel": "T41【オーディンの人】",
@@ -20607,24 +20573,6 @@
     "tags": [
       "oneway",
       "setup"
-    ]
-  },
-  {
-    "id": "vCIHfxSRfwk",
-    "title": "Haven A Site Retake Recon Lineup | Sova from A Link #valorant #lineups #sova #haven #valomate",
-    "channel": "Valomate | VALORANT Lineups App",
-    "lang": "en",
-    "agents": [
-      "sova"
-    ],
-    "maps": [
-      "haven"
-    ],
-    "short": true,
-    "pro": "",
-    "creator": "",
-    "tags": [
-      "retake"
     ]
   },
   {
@@ -20884,22 +20832,6 @@
     ]
   },
   {
-    "id": "Swfn5lB7gfI",
-    "title": "Clear A Site Before You Push | Split Fade Lineup #valorant #lineups #fade #split #valomate",
-    "channel": "Valomate | VALORANT Lineups App",
-    "lang": "en",
-    "agents": [
-      "fade"
-    ],
-    "maps": [
-      "split"
-    ],
-    "short": true,
-    "pro": "",
-    "creator": "",
-    "tags": []
-  },
-  {
     "id": "NBUoA5VnMiE",
     "title": "All 18 Viper Lineups on Abyss | VALORANT",
     "channel": "Valomate | VALORANT Lineups App",
@@ -21104,41 +21036,6 @@
     "tags": []
   },
   {
-    "id": "Gf-S-oipHMI",
-    "title": "Abyss B Site Recon Lineup | Sova from B Main #valorant #lineups #sova  #valomate",
-    "channel": "Valomate | VALORANT Lineups App",
-    "lang": "en",
-    "agents": [
-      "sova"
-    ],
-    "maps": [
-      "abyss"
-    ],
-    "short": true,
-    "pro": "",
-    "creator": "",
-    "tags": []
-  },
-  {
-    "id": "CxpMVmTw23Y",
-    "title": "Lotus C One Way | Viper Poison Cloud Setup #valorant #lineups #viper #lotus #valomate",
-    "channel": "Valomate | VALORANT Lineups App",
-    "lang": "en",
-    "agents": [
-      "viper"
-    ],
-    "maps": [
-      "lotus"
-    ],
-    "short": true,
-    "pro": "",
-    "creator": "",
-    "tags": [
-      "oneway",
-      "setup"
-    ]
-  },
-  {
     "id": "zdsUdTZYrP8",
     "title": "BBL Loita選手が使用！アビスBで使える解除阻止インセンディアリー定点 #valorant #ヴァロラント #vct #brimstone #ブリムストーン",
     "channel": "【VALORANT 定点&小技】",
@@ -21267,22 +21164,6 @@
     ]
   },
   {
-    "id": "Rl7XKi7LSk8",
-    "title": "Summit Control Mid Wall Shock-Bolt #valorant #lineup #summit #sova",
-    "channel": "Valomate | VALORANT Lineups App",
-    "lang": "en",
-    "agents": [
-      "sova"
-    ],
-    "maps": [
-      "summit"
-    ],
-    "short": true,
-    "pro": "",
-    "creator": "",
-    "tags": []
-  },
-  {
     "id": "i4fBqcisJuE",
     "title": "All 12 Brimstone Lineups on Ascent | VALORANT",
     "channel": "Valomate | VALORANT Lineups App",
@@ -21324,6 +21205,156 @@
     ],
     "maps": [
       "lotus"
+    ],
+    "short": false,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "O8N0RhvZ-I8",
+    "title": "敵だけに当たる！バインドBロングで使える操作不要フラッシュ定点 #valorant #ヴァロラント #skye #スカイ",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "skye"
+    ],
+    "maps": [
+      "bind"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "G-SR_6sPjiQ",
+    "title": "BRIMSTONE POSTPLANT LINEUP for A DEFAULT on CORRODE",
+    "channel": "ItsDANYGEN - Best Lineups & Clips",
+    "lang": "en",
+    "agents": [
+      "brimstone"
+    ],
+    "maps": [
+      "corrode"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "postplant"
+    ]
+  },
+  {
+    "id": "A-6IQcsU0mA",
+    "title": "【VALORANT】これを覚えれば強い！バインドのテホ定点集！",
+    "channel": "JUMP ON GAMES",
+    "lang": "ja",
+    "agents": [
+      "tejo"
+    ],
+    "maps": [
+      "bind"
+    ],
+    "short": false,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "NGxuKCNQaOo",
+    "title": "RRQ xavi8k選手が使用！ヘイヴンAサイト＋CT側が映る最強リコン定点 #valorant #ヴァロラント #vct #sova #ソーヴァ",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "haven"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "rkmR28dFfcs",
+    "title": "空中の旗に刺さる!?サンセットAメイン最強リコン定点 #valorant #ヴァロラント #sova #ソーヴァ",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "sunset"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "BNnm7jssljc",
+    "title": "SP Laz選手が使用！サミットAサイトで敵を一方的に撃てる最強ワンウェイケージ定点 #valorant #ヴァロラント #vct #cypher #サイファー",
+    "channel": "【VALORANT 定点&小技】",
+    "lang": "ja",
+    "agents": [
+      "cypher"
+    ],
+    "maps": [
+      "summit"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "oneway"
+    ]
+  },
+  {
+    "id": "1eHK7Ay18lI",
+    "title": "Clear Split A Main Before You Push | Fade Haunt Lineup #valorant #lineups #fade #split",
+    "channel": "Valomate | VALORANT Lineups App",
+    "lang": "en",
+    "agents": [
+      "fade"
+    ],
+    "maps": [
+      "split"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "ykhFC4FQfmg",
+    "title": "【イニシ絶望⁉】ロータスサイファー最強キモワイヤーセットアップ【VALORANT / ヴァロラント】",
+    "channel": "T41【オーディンの人】",
+    "lang": "ja",
+    "agents": [
+      "cypher"
+    ],
+    "maps": [
+      "lotus"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "setup"
+    ]
+  },
+  {
+    "id": "QPf9QaRXZTo",
+    "title": "Bind - Fade Lineups",
+    "channel": "maxWELL Lineup-Larry",
+    "lang": "en",
+    "agents": [
+      "fade"
+    ],
+    "maps": [
+      "bind"
     ],
     "short": false,
     "pro": "",
