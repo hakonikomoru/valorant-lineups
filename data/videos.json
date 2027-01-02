@@ -21812,6 +21812,109 @@
     ]
   },
   {
+    "id": "uanScLw0LjM",
+    "title": "VCT2026年セージの定点アビリティ総まとめ【サンセット】",
+    "channel": "いわた【VCTで使われたアビリティ再現】",
+    "lang": "ja",
+    "agents": [
+      "sage"
+    ],
+    "maps": [
+      "sunset"
+    ],
+    "short": false,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "Bt1iYqAM3HQ",
+    "title": "【ヘイブン】【サイファー】Aロングのワンウェイケージ定点！！#valorant #vct #イモータル #切り抜き #ヴァロラント",
+    "channel": "京VALOチャンネル",
+    "lang": "ja",
+    "agents": [
+      "cypher"
+    ],
+    "maps": [
+      "haven"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "oneway"
+    ]
+  },
+  {
+    "id": "nK5Fs2Tp_tU",
+    "title": "Scan Pearl B Main and Site With One Haunt | Fade Lineup #valorant #lineups #fade #pearl",
+    "channel": "Valomate | VALORANT Lineups App",
+    "lang": "en",
+    "agents": [
+      "fade"
+    ],
+    "maps": [
+      "pearl"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
+    "id": "3dEubdqoJts",
+    "title": "【破壊可能⁉】ヘイブンキルジョイの最強ナノスワーム定点セットアップ【VALORANT / ヴァロラント】",
+    "channel": "T41【オーディンの人】",
+    "lang": "ja",
+    "agents": [
+      "killjoy"
+    ],
+    "maps": [
+      "haven"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "setup",
+      "molly"
+    ]
+  },
+  {
+    "id": "dSheFEVcRNY",
+    "title": "【バインド】【サイファー】Bロングのワンウェイケージ定点！！#valorant #vct #イモータル #切り抜き #ヴァロラント",
+    "channel": "京VALOチャンネル",
+    "lang": "ja",
+    "agents": [
+      "cypher"
+    ],
+    "maps": [
+      "bind"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": [
+      "oneway"
+    ]
+  },
+  {
+    "id": "X_ezAp5z3Pc",
+    "title": "Sunset B Main Destroy Gadgets Shock-Bolt #valorant #lineup #sova",
+    "channel": "Valomate | VALORANT Lineups App",
+    "lang": "en",
+    "agents": [
+      "sova"
+    ],
+    "maps": [
+      "sunset"
+    ],
+    "short": true,
+    "pro": "",
+    "creator": "",
+    "tags": []
+  },
+  {
     "id": "gFa12N_hZf4",
     "title": "設置中の敵をULTで確殺！デッドロック最強ULT定点【アセント/デッドロック】",
     "channel": "【VALORANT 定点&小技】",

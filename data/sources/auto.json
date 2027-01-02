@@ -12671,5 +12671,64 @@
   "lang": "en",
   "short": true,
   "addedAt": "2026-12-31"
+ },
+ {
+  "agent": "sage",
+  "map": "sunset",
+  "youtubeId": "uanScLw0LjM",
+  "title": "VCT2026年セージの定点アビリティ総まとめ【サンセット】",
+  "channel": "いわた【VCTで使われたアビリティ再現】",
+  "lang": "ja",
+  "addedAt": "2027-01-02"
+ },
+ {
+  "agent": "cypher",
+  "map": "haven",
+  "youtubeId": "Bt1iYqAM3HQ",
+  "title": "【ヘイブン】【サイファー】Aロングのワンウェイケージ定点！！#valorant #vct #イモータル #切り抜き #ヴァロラント",
+  "channel": "京VALOチャンネル",
+  "lang": "ja",
+  "short": true,
+  "addedAt": "2027-01-02"
+ },
+ {
+  "agent": "fade",
+  "map": "pearl",
+  "youtubeId": "nK5Fs2Tp_tU",
+  "title": "Scan Pearl B Main and Site With One Haunt | Fade Lineup #valorant #lineups #fade #pearl",
+  "channel": "Valomate | VALORANT Lineups App",
+  "lang": "en",
+  "short": true,
+  "addedAt": "2027-01-02"
+ },
+ {
+  "agent": "killjoy",
+  "map": "haven",
+  "youtubeId": "3dEubdqoJts",
+  "title": "【破壊可能⁉】ヘイブンキルジョイの最強ナノスワーム定点セットアップ【VALORANT / ヴァロラント】",
+  "channel": "T41【オーディンの人】",
+  "lang": "ja",
+  "short": true,
+  "addedAt": "2027-01-02"
+ },
+ {
+  "agent": "cypher",
+  "map": "bind",
+  "youtubeId": "dSheFEVcRNY",
+  "title": "【バインド】【サイファー】Bロングのワンウェイケージ定点！！#valorant #vct #イモータル #切り抜き #ヴァロラント",
+  "channel": "京VALOチャンネル",
+  "lang": "ja",
+  "short": true,
+  "addedAt": "2027-01-02"
+ },
+ {
+  "agent": "sova",
+  "map": "sunset",
+  "youtubeId": "X_ezAp5z3Pc",
+  "title": "Sunset B Main Destroy Gadgets Shock-Bolt #valorant #lineup #sova",
+  "channel": "Valomate | VALORANT Lineups App",
+  "lang": "en",
+  "short": true,
+  "addedAt": "2027-01-02"
  }
 ]
